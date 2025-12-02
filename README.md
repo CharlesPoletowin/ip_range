@@ -1,3 +1,5 @@
+All the following information are created by Google AI Studio gemini-3-pro
+
 Here is the detailed explanation of the logic, algorithms, and design decisions used in the C++ code, formatted in Markdown.
 
 ***
